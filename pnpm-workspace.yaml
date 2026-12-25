@@ -5,3 +5,8 @@ allowBuilds:
   esbuild: false
   lefthook: false
   prisma: false
+# Prisma 7 pins versions of these that have security advisories. The
+# entries match only Prisma 7, so they stop applying once it is upgraded.
+overrides:
+  "@prisma/config@7>effect": ^3.22.1
+  "prisma@7>mysql2": ^3.25.0
